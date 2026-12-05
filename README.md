@@ -1,4 +1,3 @@
-# Pizzeria the Pantheon Bar, Brooklyn demo website
+# Mishkak Restaurant Demo Website
 
-Demo one page website built by Habtech for Pizzeria the Pantheon Bar, Brooklyn.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for Mishkak Restaurant and Grills (Maitama, Abuja) by Habtech. Not the live website.
