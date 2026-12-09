@@ -1,3 +1,3 @@
-# Mishkak Restaurant Demo Website
+# Odenigbo Place & Culture Demo Website
 
-One page demo preview built for Mishkak Restaurant and Grills (Maitama, Abuja) by Habtech. Not the live website.
+One page demo preview built for Odenigbo Place & Culture (Port Harcourt) by Habtech. Not the live website.
